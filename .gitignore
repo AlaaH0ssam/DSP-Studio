@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors
+.vscode/
+.idea/
+tempCodeRunnerFile.py
+
+# Windows
+desktop.ini
+Thumbs.db
+*.ico
+
+# Old copies kept on this computer only
+_archive/
